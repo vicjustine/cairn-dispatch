@@ -1,0 +1,18 @@
+{
+    "version": "2.0.0", 
+    "tasks": [
+        {
+            "label": "Cairn: build project reference", 
+            "type": "npm",
+            "script": "build",
+            "group": { "kind": "build", "isDefault": true },
+            "problemMatcher": "$tsc"   
+        },
+        {
+            "label": "Cairn: verify compiled dispatch",
+            "type": "npm",
+            "script": "verify",
+            "problemMatcher": []
+        }
+    ]
+}
