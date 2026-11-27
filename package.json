@@ -1,0 +1,12 @@
+{
+  "name": "cairn-dispatch",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -b",
+    "verify": "node dist/desk/verify.js"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
